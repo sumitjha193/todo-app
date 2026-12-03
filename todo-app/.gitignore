@@ -1,0 +1,9 @@
+# Python virtual environment (each person creates their own)
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local database file (your personal tasks, not code)
+todo.db
